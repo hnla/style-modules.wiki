@@ -1,0 +1,19 @@
+<hr />
+
+<h1>Members List Module</h1>
+<img style="float: left;margin-right: 20px;width: 40%;height: auto" src="https://github.com/hnla/style-modules/blob/master/members-list-module/members-as-grid-view.jpg?raw=true" alt="members lists displayed as boxes arranged in a grid" />
+<div class="description" style="overflow: hidden">
+<p>
+members list module styles your sites members list as panels. each entry is in a box style and arranged in a grid pattern.
+</p>
+<p class="">
+Installation instructions:
+</p>
+<p>Download:
+</div>
+<a href="https://github.com/hnla/style-modules/blob/master/members-list-module/members-list-module.zip?raw=true">Members List Module</a>
+</p>
+
+<div style="clear: both;padding-top: 10px">
+<hr />
+</div>
