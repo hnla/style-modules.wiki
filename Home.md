@@ -1,4 +1,4 @@
-Welcome to the home of the BuddyPress Style Modules.
+# Welcome to the home of the BuddyPress Style Modules.
 
 This is a listing for all uploaded available modules provided by members of the community
 
